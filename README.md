@@ -217,3 +217,7 @@ Designed and engineered for high-growth modern brands and enterprises.
 [![Technical evidence CI](https://github.com/Nandini905/Brightmenti/actions/workflows/technical-evidence.yml/badge.svg?branch=technical-evidence)](https://github.com/Nandini905/Brightmenti/actions/workflows/technical-evidence.yml)
 
 CI installs locked dependencies with pnpm, builds the production Vite bundle, checks dist/index.html and publishes build output and disk usage. This is a build check, not a browser, security or live deployment test. Demo accounts must be isolated from real customer data.
+
+### Verified production build — 2026-12-07
+
+CI built 111 modules in 320 ms; JavaScript 426.27 kB (118.60 kB gzip), CSS 95.27 kB (14.63 kB gzip), dist disk usage 536 KiB. [CI run](https://github.com/Nandini905/Brightmenti/actions/runs/47768178977). Build duration is not page load time; browser behavior and backend authorization are not verified by this check.
