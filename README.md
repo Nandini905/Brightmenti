@@ -42,7 +42,7 @@
 
 ### 🛡️ 2. Internal Staff & Management Engine (RBAC)
 
-The application features a secure, role-based internal ecosystem accessible to verified staff:
+The application provides role-based staff navigation and authentication API integration. Server-side authorization must be verified independently.
 
 ```
                       ┌──────────────────────┐
@@ -101,7 +101,7 @@ For evaluation and testing, you can use these built-in staff accounts on the [/l
 | **Animation Engine** | Framer Motion + CSS3 | Hardware-accelerated transitions & layout animations |
 | **Routing** | React Router v8 | Single-Page Application client routing with protected wrappers |
 | **Icons** | Lucide React | Consistent, scalable SVG iconography |
-| **Persistence** | LocalStorage + Context API | Synchronized state management for bookings & staff auth |
+| **Persistence** | LocalStorage + Context API | Client-side booking state; staff authentication uses API requests |
 | **Deployment** | Vercel | Global edge CDN delivery and continuous deployment |
 
 ---
@@ -158,7 +158,7 @@ For evaluation and testing, you can use these built-in staff accounts on the [/l
 ## ⚡ Quick Start & Local Development
 
 ### 1. Prerequisites
-- **Node.js** 18.x or higher
+- **Node.js** 22.12+ (CI uses Node 22)
 - **pnpm** (recommended) or **npm** / **yarn**
 
 ### 2. Clone the Repository
@@ -210,3 +210,10 @@ VITE_LEAD_WEBHOOK_URL=https://your-crm-webhook.com/endpoint
 
 © 2026 **Brightmenti**. All rights reserved.  
 Designed and engineered for high-growth modern brands and enterprises.
+
+
+## Technical evidence
+
+[![Technical evidence CI](https://github.com/Nandini905/Brightmenti/actions/workflows/technical-evidence.yml/badge.svg?branch=technical-evidence)](https://github.com/Nandini905/Brightmenti/actions/workflows/technical-evidence.yml)
+
+CI installs locked dependencies with pnpm, builds the production Vite bundle, checks dist/index.html and publishes build output and disk usage. This is a build check, not a browser, security or live deployment test. Demo accounts must be isolated from real customer data.
